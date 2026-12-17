@@ -1,6 +1,5 @@
-import { Link } from 'react-router-dom'
 import { RouteMap, Truck } from '../components/Art.jsx'
-import { Pill, Tag, Hl, Accordion, Arrow } from '../components/UI.jsx'
+import { Pill, Tag, Hl, Accordion } from '../components/UI.jsx'
 import { SERVICES, VALUES, LANES, STEPS } from '../data.js'
 
 const SHIPMENTS = [
@@ -17,11 +16,6 @@ export default function Home() {
       <section className="hero card-round">
         <img className="hero-art photo-cover" src="./images/hero-highway.jpg" alt="White semi truck crossing a sunlit bridge above rolling green hills" />
         <div className="hero-shade" />
-        <div className="hero-float">
-          <Tag>Flexible capacity</Tag>
-          <p>From a single pallet to a recurring multi-stop route, we size the truck to the load.</p>
-          <Link to="/services" className="mini-go" aria-label="See services"><Arrow /></Link>
-        </div>
         <div className="hero-copy">
           <Tag dark>Freight and courier, Milwaukee WI</Tag>
           <h1>Reliable freight, <Hl>delivered on time</Hl> from Milwaukee.</h1>
