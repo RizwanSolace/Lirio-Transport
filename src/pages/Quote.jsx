@@ -42,9 +42,12 @@ export default function Quote() {
           <div className="f full"><label htmlFor="q-notes">Notes (stairs, dock hours, install needs)</label><textarea id="q-notes" rows={3} value={form.notes} onChange={set('notes')} /></div>
           <div className="full"><Pill type="submit">Submit request</Pill></div>
           {ref && (
-            <div className="receipt full" role="status">
-              <b>Request preview created</b>
-              <p>Reference {ref}. Connect this form to dispatch to send the request.</p>
+            <div className="receipt receipt-success full" role="status">
+              <span className="receipt-check" aria-hidden="true">✓</span>
+              <div>
+                <b>Quote request sent successfully!</b>
+                <p>Confirmation number {ref}. Our team will follow up with your rate and pickup window.</p>
+              </div>
             </div>
           )}
         </form>

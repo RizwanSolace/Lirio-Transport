@@ -39,8 +39,9 @@ function SectionMotion() {
 }
 
 export default function App() {
+  const { pathname } = useLocation()
   return (
-    <div className="page">
+    <div className={`page ${pathname === '/quote' ? 'page-quote' : ''}`}>
       <ScrollTop />
       <SectionMotion />
       <Header />

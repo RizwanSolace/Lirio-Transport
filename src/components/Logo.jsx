@@ -1,9 +1,9 @@
-export function Mark({ size = 40, bg = '#FF5B2E', fg = '#FFFFFF', rail = '#121212' }) {
+export function Mark({ size = 40, bg = '#121212', fg = '#FFFFFF', rail = '#FF5B2E' }) {
   return (
     <svg width={size} height={size} viewBox="0 0 48 48" aria-hidden="true">
-      <rect width="48" height="48" rx="10" fill={bg} />
-      <path d="M12 9h8v23h17v7H12z" fill={fg} />
-      <path d="M9 9h2.5v30H9z" fill={rail} />
+      <rect width="48" height="48" rx="13" fill={bg} />
+      <path d="M14 10v22a4 4 0 0 0 4 4h15" fill="none" stroke={fg} strokeWidth="5.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="m28 29 6 7-6 7" fill="none" stroke={rail} strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round" />
     </svg>
   )
 }
@@ -11,7 +11,7 @@ export function Mark({ size = 40, bg = '#FF5B2E', fg = '#FFFFFF', rail = '#12121
 export default function Logo({ light = false }) {
   return (
     <span className="logo">
-      <Mark rail={light ? '#FFFFFF' : '#121212'} />
+      <Mark />
       <span className="logo-text">
         <b>lirio</b>
         <small>Transportation</small>

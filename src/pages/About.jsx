@@ -5,7 +5,7 @@ export default function About() {
   return (
     <main>
       <section className="page-hero card-round">
-        <img className="hero-art photo-cover" src="./images/about-highway.jpg" alt="Freight truck traveling on a highway" />
+        <img className="hero-art photo-cover" src="./images/about-highway.jpg" alt="White semi truck traveling on a US interstate" />
         <div className="hero-shade" />
         <div className="hero-copy">
           <Tag dark>About lirio</Tag>

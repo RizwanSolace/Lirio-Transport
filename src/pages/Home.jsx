@@ -15,7 +15,7 @@ export default function Home() {
     <main>
       {/* HERO */}
       <section className="hero card-round">
-        <img className="hero-art photo-cover" src="./images/freight-truck.jpg" alt="Freight truck traveling on a highway" />
+        <img className="hero-art photo-cover" src="./images/hero-highway.jpg" alt="Semi truck crossing a forested bridge in Washington state" />
         <div className="hero-shade" />
         <div className="hero-float">
           <Tag>Flexible capacity</Tag>
@@ -188,7 +188,7 @@ export default function Home() {
 
       {/* CTA */}
       <section className="cta card-round">
-        <img className="hero-art photo-cover" src="./images/home-truck-dock.jpg" alt="Freight trucks at a loading dock" />
+        <img className="hero-art photo-cover" src="./images/home-truck-dock.jpg" alt="Two semi trucks hauling freight along a Virginia highway" />
         <div className="hero-shade" />
         <div className="cta-copy">
           <h2>Let lirio be your partner in freight excellence.</h2>
