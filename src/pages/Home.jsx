@@ -15,7 +15,7 @@ export default function Home() {
     <main>
       {/* HERO */}
       <section className="hero card-round">
-        <img className="hero-art photo-cover" src="./images/hero-highway.jpg" alt="Semi truck crossing a forested bridge in Washington state" />
+        <img className="hero-art photo-cover" src="./images/hero-highway.jpg" alt="White freight truck crossing a bridge above a forested valley at sunset" />
         <div className="hero-shade" />
         <div className="hero-float">
           <Tag>Flexible capacity</Tag>
