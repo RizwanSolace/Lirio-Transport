@@ -71,8 +71,10 @@ main{display:flex;flex-direction:column;gap:clamp(48px,8vw,104px)}
 .hero-art{position:absolute;inset:0;width:100%;height:100%;z-index:-2}
 .hero .hero-art,.page-hero .hero-art,.cta .hero-art{object-position:center 54%}
 .hero-shade{position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(0,0,0,.1) 0%,rgba(0,0,0,.72) 100%)}
+.hero .hero-art{object-position:78% 54%}
+.hero .hero-shade{background:radial-gradient(ellipse at bottom left,rgba(0,0,0,.62),transparent 72%)}
 .hero-copy{padding:clamp(20px,4vw,48px);display:flex;flex-direction:column;gap:18px;color:#fff;align-items:flex-start}
-.hero .hero-copy{margin-left:auto;max-width:min(58%,45rem)}
+.hero .hero-copy{align-self:flex-start;max-width:min(58%,45rem)}
 .hero h1,.page-hero h1{font-size:clamp(2.3rem,6vw,4.6rem);max-width:15ch}
 .page-hero h1{max-width:18ch}
 .hero-float{position:relative;margin:22px 22px 0;width:min(300px,calc(100% - 44px));background:rgba(255,255,255,.95);border-radius:20px;padding:14px 16px;display:flex;flex-direction:column;gap:8px;font-size:.82rem;color:var(--ink)}
@@ -279,7 +281,7 @@ main{display:flex;flex-direction:column;gap:clamp(48px,8vw,104px)}
   .qform{grid-template-columns:1fr}
   .dash-truck{grid-template-columns:1fr}
   .hero .truck-g{display:none}
-  .hero .hero-copy{max-width:100%;margin-left:0}
+  .hero .hero-copy{max-width:100%}
   .hero h1{font-size:clamp(2.1rem,10vw,2.8rem)}
   .ftr-top{grid-template-columns:1fr}
 }
