@@ -10,12 +10,8 @@ export function Mark({ size = 40, bg = '#121212', fg = '#FFFFFF', rail = '#FF5B2
 
 export default function Logo({ light = false }) {
   return (
-    <span className="logo">
-      <Mark />
-      <span className="logo-text">
-        <b>lirio</b>
-        <small>Transportation</small>
-      </span>
+    <span className={`logo${light ? ' logo-light' : ''}`}>
+      <img src="/images/Logo.jpeg" alt="Lirio Transportation LLC" />
     </span>
   )
 }

@@ -1,5 +1,5 @@
 import { Pill, Tag, Hl } from '../components/UI.jsx'
-import { VALUES, LANES } from '../data.js'
+import { VALUES } from '../data.js'
 
 export default function About() {
   return (
@@ -16,11 +16,11 @@ export default function About() {
       <section className="intro">
         <div className="about-photo-frame">
           <img className="photo-cover" src="./images/delivery-team.jpg" alt="Delivery team handling boxed shipments" loading="lazy" />
-          <span className="photo-caption">Freight and delivery from Milwaukee, Wisconsin</span>
+          <span className="photo-caption">Freight and delivery across the United States</span>
         </div>
         <div className="intro-copy">
-          <h2>Built in Milwaukee for shippers who want a <Hl>straight answer.</Hl></h2>
-          <p>lirio Transportation is a freight and courier company based in Milwaukee, Wisconsin. For five years we have been developing and refining a delivery service that works for residential customers, retailers and businesses alike.</p>
+          <h2>Built for shippers who want a <Hl>straight answer.</Hl></h2>
+          <p>Lirio Transportation LLC is a freight and courier company serving residential customers, retailers and businesses nationwide. For five years we have been developing and refining a delivery service that works for every shipment.</p>
           <p>We guide you through the whole delivery process, answer any question you have, and make sure your cargo and deliveries arrive on time, no matter where they need to go.</p>
           <Pill to="/quote">Get a quote</Pill>
         </div>
@@ -44,20 +44,12 @@ export default function About() {
       <section className="coverage">
         <div className="coverage-image">
           <img className="photo-cover" src="./images/about-forklift.jpg" alt="Forklift at a freight loading dock" loading="lazy" />
-          <div className="coverage-location"><span>Home base</span><b>Milwaukee, Wisconsin</b></div>
         </div>
         <div className="coverage-copy">
           <Tag>Service area</Tag>
-          <h2>Milwaukee is our <Hl>home base.</Hl></h2>
-          <p>We serve local residential and commercial customers, with freight services reaching destinations across the US.</p>
-          <div className="coverage-routes">
-            <h3>Nearby destinations</h3>
-            <div>
-              {LANES.slice(1).map(([city, distance]) => (
-                <span key={city}><b>{city}</b><small>{distance}</small></span>
-              ))}
-            </div>
-          </div>
+          <h2>Service across <Hl>all 50 states.</Hl></h2>
+          <p>Our freight and delivery services are available nationwide. Contact dispatch to plan a shipment wherever it needs to go.</p>
+          <a className="phone-contact" href="tel:+14149288787">Dispatcher: 414-928-8787</a>
           <Pill to="/quote">Plan a shipment</Pill>
         </div>
       </section>

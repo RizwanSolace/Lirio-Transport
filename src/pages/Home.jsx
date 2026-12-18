@@ -1,6 +1,6 @@
 import { RouteMap, Truck } from '../components/Art.jsx'
 import { Pill, Tag, Hl, Accordion } from '../components/UI.jsx'
-import { SERVICES, VALUES, LANES, STEPS } from '../data.js'
+import { SERVICES, VALUES, STEPS } from '../data.js'
 
 const SHIPMENTS = [
   { id: '#LIRIO-4821', route: 'MKE to CHI', who: 'LTL, 6 pallets', status: 'In transit', time: 'ETA 2:40 PM' },
@@ -17,32 +17,21 @@ export default function Home() {
         <img className="hero-art photo-cover" src="./images/hero-highway.jpg" alt="White semi truck crossing a sunlit bridge above rolling green hills" />
         <div className="hero-shade" />
         <div className="hero-copy">
-          <Tag dark>Freight and courier, Milwaukee WI</Tag>
-          <h1>Reliable freight, <Hl>delivered on time</Hl> from Milwaukee.</h1>
+          <Tag dark>Nationwide freight service</Tag>
+          <h1>Freight that moves <Hl>your business forward.</Hl></h1>
           <div className="row-gap">
-            <Pill to="/quote">Ship with us</Pill>
-            <Pill to="/services" tone="glass">Our services</Pill>
+            <Pill to="/quote">Request a freight quote</Pill>
+            <Pill to="/services" tone="glass">Explore our services</Pill>
           </div>
         </div>
       </section>
-      {/* INTRO AND LANES */}
+      {/* INTRO */}
       <section className="hero-intro">
         <div className="hero-intro-title">
-          <span className="eyebrow">Milwaukee roots · nationwide reach</span>
-          <h2>Freight that moves <Hl>with you.</Hl></h2>
+          <span className="eyebrow">Nationwide reach</span>
+          <h2>One dependable partner for <Hl>every delivery.</Hl></h2>
         </div>
-        <p>We handle residential and commercial express courier, LTL freight and appliance delivery across the US, with safe handling and a delivery window you can plan around.</p>
-        <div className="lanes">
-          <p className="eyebrow">Popular lanes from Milwaukee <span>Approximate road miles</span></p>
-          <div className="lanes-row">
-            {LANES.map(([city, d]) => (
-              <div key={city} className="lane">
-                <b>{city}</b>
-                <span>{d}</span>
-              </div>
-            ))}
-          </div>
-        </div>
+        <p>From palletized LTL freight and scheduled distribution to urgent courier runs, appliance delivery and furniture assembly, our team serves businesses and households nationwide.</p>
       </section>
 
       {/* INTRO */}
@@ -59,9 +48,9 @@ export default function Home() {
           </div>
         </div>
         <div className="intro-copy">
-          <h2>Freight demands are tight. We help you <Hl>stay ahead.</Hl></h2>
-          <p>From proactive safety measures to straight customer service, lirio Transportation is committed to delivering your cargo and packages safely and on time, as promised.</p>
-          <p className="muted">One carrier for pallets, appliances, furniture and urgent same-day runs, based right here in Milwaukee.</p>
+          <h2>Every shipment gets <Hl>careful attention.</Hl></h2>
+          <p>We coordinate each delivery with clear communication, careful handling and a team that takes responsibility from pickup through delivery.</p>
+          <p className="muted">We support local deliveries and freight service to destinations across all 50 states.</p>
           <Pill to="/about">Learn more about us</Pill>
         </div>
       </section>
@@ -81,8 +70,8 @@ export default function Home() {
 
       {/* STATS */}
       <section className="stats">
-        <div className="stat"><b>5<small> years</small></b><span>Delivering for Milwaukee shippers</span></div>
-        <div className="stat"><b>5<small> services</small></b><span>From LTL to furniture assembly</span></div>
+        <div className="stat"><b>5<small> years</small></b><span>Delivering for shippers nationwide</span></div>
+        <div className="stat"><b>7<small> services</small></b><span>From reefer loads to final-mile delivery</span></div>
         <div className="stat"><b>Same<small> day</small></b><span>On demand courier available</span></div>
       </section>
 
@@ -151,8 +140,8 @@ export default function Home() {
           <RouteMap className="fill" />
           <div className="ship-float">
             <b>#LIRIO-4821</b>
-            <span>Pickup: Milwaukee, WI</span>
-            <span>Delivery: Chicago, IL</span>
+            <span>Pickup: Nationwide</span>
+            <span>Delivery: Nationwide</span>
           </div>
         </div>
         <div>
@@ -185,9 +174,9 @@ export default function Home() {
         <img className="hero-art photo-cover" src="./images/home-truck-dock.jpg" alt="Two semi trucks hauling freight along a Virginia highway" />
         <div className="hero-shade" />
         <div className="cta-copy">
-          <h2>Let lirio be your partner in freight excellence.</h2>
-          <p>Tell us what is moving. We will come back with a rate and a pickup window.</p>
-          <Pill to="/quote">Get started</Pill>
+          <h2>Ready to move your next shipment?</h2>
+          <p>Share your shipment details and our team will help you find the right service and provide a quote.</p>
+          <Pill to="/quote">Request a quote</Pill>
         </div>
       </section>
     </main>

@@ -20,8 +20,8 @@ export default function Quote() {
           <h1>Tell us what is <Hl>moving.</Hl></h1>
           <p>Send the basics and a dispatcher will reply with a rate and a pickup window.</p>
           <dl className="desk">
-            <div><dt>Terminal</dt><dd>Milwaukee, Wisconsin</dd></div>
-            <div><dt>Service area</dt><dd>Local and nationwide</dd></div>
+            <div><dt>Dispatcher</dt><dd><a href="tel:+14149288787">414-928-8787</a></dd></div>
+            <div><dt>Service area</dt><dd>All 50 states</dd></div>
           </dl>
         </div>
 

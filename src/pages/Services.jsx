@@ -8,7 +8,7 @@ export default function Services() {
         <div className="hero-shade" />
         <div className="hero-copy">
           <Tag dark>Services</Tag>
-          <h1>Five services, <Hl>one carrier.</Hl></h1>
+          <h1>Seven services, <Hl>one carrier.</Hl></h1>
         </div>
       </section>
 
@@ -17,7 +17,7 @@ export default function Services() {
           <article key={s.code} className="svc">
             <img
               className="svc-photo photo-cover"
-              src={{ LTL: './images/service-ltl.jpg', APP: './images/service-appliances.jpg', NDS: './images/service-national.jpg', ODD: './images/service-courier.jpg', FAS: './images/service-furniture.jpg' }[s.code]}
+              src={{ LTL: './images/service-ltl.jpg', RFR: './images/freight-truck.jpg', FTL: './images/service-national.jpg', APP: './images/service-appliances.jpg', NDS: './images/service-national.jpg', ODD: './images/service-courier.jpg', FAS: './images/service-furniture.jpg' }[s.code]}
               alt={`${s.name} logistics`}
               loading="lazy"
             />
